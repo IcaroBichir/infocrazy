@@ -23,15 +23,19 @@ date: 2026-12-21T11:00:00-05:00
 <style>
 .post-fig { text-align: center; margin: 1.75rem 0; }
 .post-fig img { max-width: 100%; width: 100%; height: auto; border-radius: 4px; }
-.post-fig video { width: 100%; max-width: 360px; height: auto; border-radius: 8px; background: #0c0c18; }
 .post-fig figcaption { font-size: 0.85em; opacity: 0.75; margin-top: 0.5rem; }
 .post-fig.narrow img { max-width: 480px; }
+.post-fig .ig-wrap { display: flex; justify-content: center; }
+.post-fig .ig-wrap iframe { margin: 0 auto !important; }
 </style>
 
 <figure class="post-fig">
-  <video src="/videos/dlc_tampa_2026_recap.mp4" poster="/videos/dlc_tampa_2026_recap_poster.jpg" controls playsinline preload="none" controlsList="nodownload"></video>
+  <div class="ig-wrap"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DhOUgyDMpgR/" data-instgrm-version="14" style="max-width: 400px; min-width: 0; width: 100%; margin: 0 auto;">
+    <a href="https://www.instagram.com/reel/DhOUgyDMpgR/" target="_blank">View the recap on Instagram</a>
+  </blockquote></div>
   <figcaption>The finished recap: 24 seconds, 1080×1920, cut entirely from the command line.</figcaption>
 </figure>
+<script async src="//www.instagram.com/embed.js"></script>
 
 I spent last weekend at the Disney Lorcana Challenge in Tampa ([the results are here](/blog/dlc-tampa-results-in-lorcana-mcp/)). I came home with what I always come home with: 17 short phone clips, 19 photos, and no time to edit any of it.
 
