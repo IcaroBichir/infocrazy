@@ -3,7 +3,7 @@ layout: post
 title: "\"What's New in My Binder?\": Comparing Two Lorcana Collection Exports"
 modified:
 categories: blog
-excerpt: "241 new cards in five weeks. The new compare_collections tool in lorcana-mcp shows what changed between two exports, what the new cards are worth, and which deck they finally finished."
+excerpt: "241 more cards in five weeks. The new compare_collections tool in lorcana-mcp shows what changed between two exports, what the added cards are worth, and what they do for your decks."
 tags: [mcp, lorcana, python, claude, ai, tcg, collection]
 comments: true
 og_image: og-lorcana-collection-comparison.jpg
@@ -45,7 +45,7 @@ So `lorcana-mcp` has a new tool, `compare_collections`. Give it the old export a
 
 ### Five weeks of cards
 
-I compared my November 16 export with the one from December 22, two days after the Disney Lorcana Challenge in Tampa:
+I compared my November 16 export with the one from December 22, two days after the Disney Lorcana Challenge in Tampa. Shortened:
 
 ```
 Copies: 2872 → 3113 (+241). Different cards: 783 → 865.
@@ -60,18 +60,18 @@ All new copies together: $148.23
 
 Look at the photo again. Donald and Woody are the two loose cards on the table.
 
-Those three cards are about half the value of all 241. The other half is spread over 238 cards, most of them worth cents. That's normal for opening packs, but it's different to see it as a number.
+Those three cards are about half the value of all 241. The other half is spread over 238 cards, most of them worth cents. You can guess that from a pile of cards, but it's different to see it as a number.
 
 ---
 
-### Which decks did it finish?
+### What did it do for my decks?
 
 This is the reason I wanted the tool. Pass it your deck files, and it checks each one before and after:
 
-- **Toy Tribal went from 56 to 60 cards.** It was missing four Grandmother Willow, and the new export has them. That deck is done.
-- **Lilo & Stitch went from 37 to 50.** The reply lists the ten copies I still don't own, with the price of each, $16.73 in total.
+- **Toy Tribal went from 56 to 60 cards.** The four it was missing were Grandmother Willow. The funny part: I already owned them. I'd ordered four back in August, and they weren't in my November export. The tool can only compare what's in the files, so a surprise like this is worth a look.
+- **Lilo & Stitch went from 37 to 50,** counting those same four Willows. Each deck is checked on its own, so one copy can count for two decks. The reply lists the ten copies I still don't own, with the price of each, $16.73 in total.
 
-You can also give it a watchlist. Mine had two lines: Mickey Mouse - Bob Cratchit ("found, 1 new") and Olaf ("not found, you don't own it").
+You can also give it a watchlist. I tried it with two lines: Mickey Mouse - Bob Cratchit ("found, 1 new") and Olaf ("not found, you don't own it").
 
 ---
 
@@ -85,17 +85,17 @@ The tool compares by card first, then by exact printing. Same card, different pr
 
 ### The mistakes it looks for
 
-Comparing two files is easy. Comparing the *wrong* two files is easier, and the result looks just as convincing. So it checks first, and puts the warning at the top:
+Comparing two files is easy. Comparing the *wrong* two files is easier, and the result looks just as convincing. So it looks for the common mistakes and puts a warning at the top. It can't catch every mix-up, so check that the older file goes first:
 
 - **The files are the wrong way around.** Then 241 new cards become 241 lost ones.
 - **They're two different people's collections.**
-- **A quantity can't be read.** It names the row. An early version read "1,000" as zero and reported the card as gone.
+- **A quantity can't be read.** It names the row, so a typo doesn't look like a card you lost.
 
 ---
 
 ### Do this once after updating
 
-Building this meant checking the collection files closely, and that turned up an older bug. `lorcana-mcp` adds card data to your export, and for three sets (Azurite Sea, Whispers in the Well and Winterspell) one of its sources had the wrong "inkable" value for some cards. In my file, 151 rows said a card couldn't be used as ink when it can.
+Building this meant checking the collection files closely, and that turned up an older bug. `lorcana-mcp` adds card data to your export, and one of its sources had the wrong "inkable" value for many cards in Azurite Sea, Whispers in the Well and Winterspell. In my file, 151 rows said a card couldn't be used as ink when it can.
 
 It's fixed, but files made with an older version still have the old values. Ask Claude to **enrich your collection again, from scratch**. Your quantities don't change.
 
@@ -103,7 +103,7 @@ It's fixed, but files made with an older version still have the old values. Ask 
 
 ### Try it
 
-> *"Compare my collection exports from November and December. What's new, and does it finish any of the decks in ~/lorcana/decks?"*
+> *"Compare my collection exports from November and December. What's new, and does it finish my deck in ~/lorcana/toy_tribal.md?"*
 
 Keep your old exports. You need two to compare.
 

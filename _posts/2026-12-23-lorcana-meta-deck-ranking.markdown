@@ -3,7 +3,7 @@ layout: post
 title: "\"Which Deck Can I Actually Build?\": Ranking Tournament Lists by What I Own"
 modified:
 categories: blog
-excerpt: "84 tournament decklists, one card collection. The new rank_meta_decks tool in lorcana-mcp sorts them by how close I am to building each one, what I could borrow, and what the rest would cost."
+excerpt: "84 current decklists, one card collection. The new rank_meta_decks tool in lorcana-mcp sorts them by how close I am to building each one, what I could borrow, and what the rest would cost."
 tags: [mcp, lorcana, python, claude, ai, tcg, deck building]
 comments: true
 og_image: og-lorcana-meta-ranking.jpg
@@ -45,7 +45,7 @@ That's the new tool, `rank_meta_decks`.
 
 ### The answer for my collection
 
-I gave it my collection file, my own decks to leave alone, and my partner's collection as a lender. These are the top three:
+I gave it my collection file, the decks I want to leave alone, and a second collection I can borrow from. It looks at the lists published since Hyperia City came out, 84 of them, mostly from tournaments. These are the top three:
 
 | Deck | Cards I can use | Cost to finish |
 |---|---|---|
@@ -53,9 +53,9 @@ I gave it my collection file, my own decks to leave alone, and my partner's coll
 | Amber/Sapphire Zootopia Detectives, Worlds Top 16 | 37 of 60 (27 mine, 10 borrowed) | $59.84 |
 | Amethyst/Emerald Retro Discard, London Top 4 | 36 of 60 (29 mine, 7 borrowed) | $130.43 |
 
-Two cards separate first and third place. The price goes up five times. That's hard to see by flipping through a binder.
+Two cards separate first and third place. The price is five times as high. That's hard to see by flipping through a binder.
 
-For the closest deck it also writes the shopping list, with the exact printing behind every price:
+For the closest deck it also writes the shopping list, with the exact printing behind every price. The first three lines:
 
 ```
 - 3x Olaf - Snowman of Action ($7.80: 3 × $2.60, Winterspell #122, Normal)
@@ -72,11 +72,11 @@ The simple version of this tool counts how many of the 60 cards are in your coll
 So every copy goes into one of four groups:
 
 - **Free:** I own it, and none of the decks I want to keep needs it.
-- **Borrowable:** my partner owns it, and none of *their* decks needs it.
+- **Borrowable:** it's in the other collection, and no deck over there needs it.
 - **In use:** I own it, but it's sleeved in another deck.
-- **Missing:** nobody has it.
+- **Missing:** I don't own it, and there's no spare to borrow.
 
-The cost to finish covers the last two. If I'm not willing to take a deck apart, an "in use" card is one I have to buy again. The reply says separately how much I'd save by pulling those copies out.
+The cost to finish covers the last two. If I'm not willing to take a deck apart, an "in use" card is one I have to buy again. For the closest deck, the reply says how much I'd save by pulling those copies out.
 
 ---
 
@@ -92,12 +92,12 @@ Now each price belongs to one printing: set, card number and finish. Missing car
 
 **It ranks how buildable a deck is, not how good it is.** My number one is a list from a local event with no recorded placement. Number two is a World Championship Top 16 deck. If I were spending money, the extra $34 might be worth it.
 
-That sentence opens every reply, in bold. A table sorted from 1 to 5 looks like a recommendation, and this one isn't.
+A line like that opens every ranking, in bold. A table sorted from 1 to 5 looks like a recommendation, and this one isn't.
 
 Two more limits:
 
 - **It only knows the decklists bundled with the tool,** and those are typed in after each event.
-- **Incomplete lists are skipped, and named.** Some decklists only exist as an Instagram image, and a few of those add up to 59 cards.
+- **Incomplete lists are skipped, and named.** Some decklists only exist as an Instagram image, and a few of those came out short, at 50 to 59 cards.
 
 ---
 
@@ -105,8 +105,8 @@ Two more limits:
 
 Update `lorcana-mcp`, restart your AI tool, and ask:
 
-> *"Which tournament deck am I closest to building? My collection is at ~/lorcana/collection.csv. Keep the decks in ~/lorcana/decks whole."*
+> *"Which tournament deck am I closest to building? My collection is at ~/lorcana/collection.csv. Keep my deck in ~/lorcana/toy_tribal.md whole."*
 
-> *"Same question, but only Amber decks, and I don't want to spend more than $30."*
+> *"Same question, but only Amber decks, and I don't want to spend more than $40."*
 
 *Earlier: [1,516 Players, Into an MCP](/blog/dlc-tampa-results-in-lorcana-mcp/) · Next: ["What's New in My Binder?"](/blog/lorcana-collection-comparison/)*

@@ -52,7 +52,7 @@ Going first in a 60-card deck, no mulligan, the chance of having at least one co
 | Opening hand | 11.7% | 22.2% | 31.5% | 40.0% |
 | 2 | 13.3% | 25.1% | 35.4% | 44.5% |
 | 3 | 15.0% | 28.0% | 39.1% | 48.8% |
-| 5 | 18.3% | 33.6% | 46.2% | 56.5% |
+| 5 | 18.3% | 33.6% | 46.2% | 56.6% |
 | 8 | 23.3% | 41.5% | 55.6% | 66.5% |
 
 By turn 8, one game in three still hasn't shown you a card you play four of. When a deck "never draws" its best card, that's usually not bad luck. It's this table.
@@ -71,7 +71,7 @@ The cost limit matters. Without it, the tool would also count the six-cost Lilo 
 
 ---
 
-### The mulligan is in the rules, so I read the rules
+### The mulligan follows the official rules
 
 In Lorcana you can put any number of cards from your opening hand on the bottom of your deck, draw that many, and then shuffle. The order matters. Because the shuffle comes **last**, you can't draw back a card you just put away. That makes the mulligan a little better than putting cards back, shuffling and redrawing.
 
@@ -85,7 +85,7 @@ That's a ceiling, not advice. It assumes you throw away a perfectly good hand to
 
 The best bug in this one came from the rulebook. A reviewer agent read the official Comprehensive Rules against the code and found section 5.2.6: a card with "&" in its name has **both** names. Lilo & Stitch is a character named Lilo, a character named Stitch, and a character named Lilo & Stitch.
 
-The first version of the tool didn't count it as a Stitch. In my deck that changed "any Stitch by turn 5" from 78% to 91.5%. Every test had passed, because the tests shared my wrong assumption.
+The first version of the tool didn't count it as a Stitch. In my deck that changed "any Stitch by turn 5" from 78% to 91.5%. Every test had passed, because the tests shared the same wrong assumption.
 
 ---
 
@@ -101,8 +101,8 @@ A separate calculation, written without looking at the first one, agreed in all 
 
 ### Try it
 
-> *"Going first, what are my odds of a two-cost character on turn 2? Here's my deck."*
+> *"Going first, what are my odds of a character I can play by turn 2, costing 2 or less? Here's my deck."*
 
-> *"How many copies of a card do I need for a 60% chance of seeing it by turn 5?"*
+> *"How many copies of a card do I need for a 50% chance of seeing it by turn 5?"*
 
 *Earlier: ["What's New in My Binder?"](/blog/lorcana-collection-comparison/) · Next: ["6 Wins, 21 Losses"](/blog/lorcana-game-history/)*

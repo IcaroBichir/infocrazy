@@ -3,7 +3,7 @@ layout: post
 title: "\"6 Wins, 21 Losses\": Turning Lorcana Game Logs Into a Record"
 modified:
 categories: blog
-excerpt: "I had 27 practice games written up in Markdown and no idea what they added up to. Two new lorcana-mcp tools write the entries from a duels.ink log and total the record by deck and matchup."
+excerpt: "I had 27 test games written up in Markdown, most of them played by Claude, and no idea what they added up to. Two new lorcana-mcp tools write the entries from a duels.ink log and total the record by deck and matchup."
 tags: [mcp, lorcana, python, claude, ai, tcg, duels.ink, markdown]
 comments: true
 og_image: og-lorcana-game-history.jpg
@@ -32,7 +32,7 @@ date: 2026-12-23T13:00:00-05:00
 
 <figure class="post-fig">
   <img src="/images/og-lorcana-game-history.jpg" alt="Card reading “6 wins, 21 losses” next to a record panel: 0–6 against Amber/Emerald, 1–5 against Amber/Amethyst, 2–3 against Amber/Sapphire" loading="lazy">
-  <figcaption>Six wins and twenty-one losses, sorted by what beat us.</figcaption>
+  <figcaption>Six wins and twenty-one losses, sorted by what beat the decks.</figcaption>
 </figure>
 
 In November I wrote about [a tool that reviews a duels.ink game log](/blog/lorcana-game-log-review/) and tells you where the game went wrong. I also keep a Markdown file for each deck: a table of games at the top, and a short write-up of each one below.
@@ -43,14 +43,14 @@ Each write-up is useful by itself. But after 27 of them, nothing told me the ove
 
 ### The record
 
-`summarize_history` reads those files and adds them up. The first line of its reply was:
+`summarize_history` reads those files and adds them up. Its reply starts like this:
 
 ```
 Record: 6–21 (22%)
 27 game(s) from 4 file(s).
 ```
 
-Ouch. Most of those were test games against bots, trying out decks before Tampa, so it's more the decks' record than mine. The useful part is the breakdown:
+Ouch. But it isn't really *my* record. Claude played 19 of those games for me, I played six, and we shared two. Nearly all were against bots, to test decks. So this is how the decks did, not how I play. The useful part is the breakdown:
 
 | Opponent's inks | Record |
 |---|---|
@@ -60,18 +60,20 @@ Ouch. Most of those were test games against bots, trying out decks before Tampa,
 | Amber/Steel | 1–2 |
 | Mirror match | 2–1 |
 
-Twelve of the 27 games were against the first two, and only one was a win. That's eleven of the 21 losses in two matchups. Reading the write-ups one by one, each loss had its own explanation. Added up, they point at the same problem: these decks don't have an answer for Amber/Emerald and Amber/Amethyst.
+The other four were one game each, all losses.
 
-It also splits the record by deck, by who went first, and by bot level or real player. The samples are small, so I read it as "test this next," not as proof.
+Twelve of the 27 games were against the first two, and only one was a win. That's eleven of the 21 losses in two matchups. Reading the write-ups one by one, each loss had its own explanation. Added up, there's a pattern. Three different decks lost to Amber/Emerald. All five Amber/Amethyst losses came from one deck.
+
+It also splits the record by deck, by who went first, by who played, and by bot level or real player. The samples are small, so I read it as "test this next," not as proof.
 
 ---
 
 ### Writing the entry
 
-The other half is `record_game`. Paste the log, say which deck you were on, and you get back a table row and a short section, ready to paste:
+The other half is `record_game`. Paste the log, say which deck you were on and who you played, and you get back a table row and a short section, ready to paste. Here's one I played myself, shortened:
 
 ```
-| 1 | 2026-12-23 | Amber/Steel Lilo & Stitch + Angel, songs (Bot, Strong) | WIN 20–6 (on the play) |
+| 1 | 2026-12-23 | Amber/Steel Lilo & Stitch + Angel, songs (Bot, Strong) | **WIN 20–6** (on the play) | Icaro |
 
 - Lore by turn (you–opponent): T3 1–0, T5 5–0, T7 11–0, T8 11–3 ...
 - Your lore came from: Lilo & Stitch - Fun-Loving Friends 18, Stitch - Protector of Frogs 2.
@@ -88,7 +90,7 @@ Only facts from the log go in. The advice stays in `analyze_game_log`, and the t
 
 Neither tool writes anything. `record_game` gives you text, and you paste it.
 
-That was a choice. They're my notes, and the files aren't all in quite the same format. A tool that edits them could break something I wouldn't notice for weeks. If you're using an AI tool that can edit files, you can ask it to paste the entry for you, and you'll see the change.
+That was a choice. They're my notes, and I don't always write them the same way. A tool that edits them could break something I wouldn't notice for weeks. If you're using an AI tool that can edit files, you can ask it to paste the entry for you, and you'll see the change.
 
 It can read the history file, if you point it there. Then it picks the next game number and matches your columns.
 
@@ -108,8 +110,8 @@ Most of the work was in what happens when something is missing:
 
 > *"Here's my duels.ink log, I was on Toy Tribal. Write it up for my history file."*
 
-> *"What's my record by matchup? The files are in ~/lorcana/game_history."*
+> *"What's my record by matchup? The files are ~/lorcana/history/toy_tribal.md and ~/lorcana/history/lilo_stitch.md."*
 
-All you need is a Markdown table with a Result column. If you've been keeping notes, you may already have one.
+All you need is a Markdown table with a Result column and an Opponent, Date or # column. If you've been keeping notes, you may already have one.
 
 *Earlier: ["Will I Have It by Turn 3?"](/blog/lorcana-draw-odds/) · [Start of the series: Why I Built It](/blog/lorcana-mcp-part-1-why-i-built-it/)*
