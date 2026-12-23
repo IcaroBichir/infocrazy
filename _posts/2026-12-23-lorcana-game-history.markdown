@@ -7,7 +7,6 @@ excerpt: "I had 27 test games written up in Markdown, most of them Claude agains
 tags: [mcp, lorcana, python, claude, ai, tcg, duels.ink, markdown]
 comments: true
 og_image: og-lorcana-game-history.jpg
-published: false
 date: 2026-12-23T13:00:00-05:00
 ---
 

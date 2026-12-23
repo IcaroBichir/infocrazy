@@ -7,7 +7,6 @@ excerpt: "84 current decklists, one card collection. The new rank_meta_decks too
 tags: [mcp, lorcana, python, claude, ai, tcg, deck building]
 comments: true
 og_image: og-lorcana-meta-ranking.jpg
-published: false
 date: 2026-12-23T10:00:00-05:00
 ---
 

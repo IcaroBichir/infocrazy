@@ -7,7 +7,6 @@ excerpt: "Four copies of a two-drop sounds like plenty. The chance of having it 
 tags: [mcp, lorcana, python, claude, ai, tcg, probability]
 comments: true
 og_image: og-lorcana-draw-odds.jpg
-published: false
 date: 2026-12-23T12:00:00-05:00
 ---
 

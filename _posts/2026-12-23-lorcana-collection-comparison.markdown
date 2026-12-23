@@ -7,7 +7,6 @@ excerpt: "241 more cards in five weeks. The new compare_collections tool in lorc
 tags: [mcp, lorcana, python, claude, ai, tcg, collection]
 comments: true
 og_image: og-lorcana-collection-comparison.jpg
-published: false
 date: 2026-12-23T11:00:00-05:00
 ---
 
