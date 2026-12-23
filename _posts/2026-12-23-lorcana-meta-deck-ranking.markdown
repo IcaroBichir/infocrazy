@@ -49,11 +49,11 @@ I gave it my collection file, the decks I want to leave alone, and a second coll
 
 | Deck | Cards I can use | Cost to finish |
 |---|---|---|
-| Emerald/Ruby Discard Control, from a local tournament | 38 of 60 (29 mine, 9 borrowed) | $25.92 |
+| Emerald/Ruby Discard Control, from a local tournament | 37 of 60 (28 mine, 9 borrowed) | $26.00 |
 | Amber/Sapphire Zootopia Detectives, Worlds Top 16 | 37 of 60 (27 mine, 10 borrowed) | $59.84 |
 | Amethyst/Emerald Retro Discard, London Top 4 | 36 of 60 (29 mine, 7 borrowed) | $130.43 |
 
-Two cards separate first and third place. The price is five times as high. That's hard to see by flipping through a binder.
+One card separates first and third place. The price is five times as high. That's hard to see by flipping through a binder.
 
 For the closest deck it also writes the shopping list, with the exact printing behind every price. The first three lines:
 
@@ -103,7 +103,7 @@ Two more limits:
 
 ### Try it
 
-Update `lorcana-mcp`, restart your AI tool, and ask:
+It's in [lorcana-mcp 2.12.0](https://github.com/IcaroBichir/lorcana-mcp/releases/tag/v2.12.0). Update, restart your AI tool, and ask:
 
 > *"Which tournament deck am I closest to building? My collection is at ~/lorcana/collection.csv. Keep my deck in ~/lorcana/toy_tribal.md whole."*
 

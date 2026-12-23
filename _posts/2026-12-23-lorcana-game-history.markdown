@@ -3,7 +3,7 @@ layout: post
 title: "\"6 Wins, 21 Losses\": Turning Lorcana Game Logs Into a Record"
 modified:
 categories: blog
-excerpt: "I had 27 test games written up in Markdown, most of them played by Claude, and no idea what they added up to. Two new lorcana-mcp tools write the entries from a duels.ink log and total the record by deck and matchup."
+excerpt: "I had 27 test games written up in Markdown, most of them Claude against bots, and no idea what they added up to. Two new lorcana-mcp tools write the entries from a duels.ink log and total the record by deck and matchup."
 tags: [mcp, lorcana, python, claude, ai, tcg, duels.ink, markdown]
 comments: true
 og_image: og-lorcana-game-history.jpg
@@ -31,8 +31,8 @@ date: 2026-12-23T13:00:00-05:00
 </style>
 
 <figure class="post-fig">
-  <img src="/images/og-lorcana-game-history.jpg" alt="Card reading “6 wins, 21 losses” next to a record panel: 0–6 against Amber/Emerald, 1–5 against Amber/Amethyst, 2–3 against Amber/Sapphire" loading="lazy">
-  <figcaption>Six wins and twenty-one losses, sorted by what beat the decks.</figcaption>
+  <img src="/images/lorcana-score-sheet.jpg" alt="A fountain pen resting on a printed game score sheet filled with tally marks" loading="lazy">
+  <figcaption>Keeping score the old way. Photo: <a href="https://www.pexels.com/photo/close-up-of-role-playing-game-score-sheet-with-pen-40243863/">Clément Proust / Pexels</a>.</figcaption>
 </figure>
 
 In November I wrote about [a tool that reviews a duels.ink game log](/blog/lorcana-game-log-review/) and tells you where the game went wrong. I also keep a Markdown file for each deck: a table of games at the top, and a short write-up of each one below.
@@ -50,7 +50,11 @@ Record: 6–21 (22%)
 27 game(s) from 4 file(s).
 ```
 
-Ouch. But it isn't really *my* record. Claude played 19 of those games for me, I played six, and we shared two. Nearly all were against bots, to test decks. So this is how the decks did, not how I play. The useful part is the breakdown:
+Ouch. But it isn't really *my* record. These are test games. Claude played 19 of them, I played six, and we shared two.
+
+**Every game Claude played was against a duels.ink bot, never a real person.** The only game recorded against a real player is one I played myself. So this is how the decks did in practice, not how I play.
+
+The useful part is the breakdown:
 
 | Opponent's inks | Record |
 |---|---|
@@ -107,6 +111,8 @@ Most of the work was in what happens when something is missing:
 ---
 
 ### Try it
+
+Both are in [lorcana-mcp 2.12.0](https://github.com/IcaroBichir/lorcana-mcp/releases/tag/v2.12.0). Update, restart your AI tool, and ask:
 
 > *"Here's my duels.ink log, I was on Toy Tribal. Write it up for my history file."*
 

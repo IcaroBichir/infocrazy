@@ -31,8 +31,8 @@ date: 2026-12-23T12:00:00-05:00
 </style>
 
 <figure class="post-fig">
-  <img src="/images/og-lorcana-draw-odds.jpg" alt="Card reading “Will I have it by turn 3?” next to a panel of draw odds: 44% for a four-of on turn 2, 69% with a full mulligan, 91% for 13 Shift bases by turn 3" loading="lazy">
-  <figcaption>Real numbers from one of my decks, going first.</figcaption>
+  <img src="/images/lorcana-riffle-shuffle.jpg" alt="Close-up of two hands riffle shuffling a deck of playing cards" loading="lazy">
+  <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Riffle_Shuffle.jpg">“Riffle Shuffle”</a> by Alexey Musulev, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, cropped.</figcaption>
 </figure>
 
 Grandmother Willow is one of the best two-cost cards in Amber, so my Lilo & Stitch deck plays the maximum four copies. Going first, how often do I have one on turn 2?
@@ -100,6 +100,8 @@ A separate calculation, written without looking at the first one, agreed in all 
 ---
 
 ### Try it
+
+It's in [lorcana-mcp 2.12.0](https://github.com/IcaroBichir/lorcana-mcp/releases/tag/v2.12.0). Update, restart your AI tool, and ask:
 
 > *"Going first, what are my odds of a character I can play by turn 2, costing 2 or less? Here's my deck."*
 

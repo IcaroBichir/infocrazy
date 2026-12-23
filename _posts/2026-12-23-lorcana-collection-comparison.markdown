@@ -103,6 +103,8 @@ It's fixed, but files made with an older version still have the old values. Ask 
 
 ### Try it
 
+It's in [lorcana-mcp 2.12.0](https://github.com/IcaroBichir/lorcana-mcp/releases/tag/v2.12.0). Update, restart your AI tool, and ask:
+
 > *"Compare my collection exports from November and December. What's new, and does it finish my deck in ~/lorcana/toy_tribal.md?"*
 
 Keep your old exports. You need two to compare.
