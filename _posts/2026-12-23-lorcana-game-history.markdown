@@ -30,8 +30,8 @@ date: 2026-12-23T13:00:00-05:00
 </style>
 
 <figure class="post-fig">
-  <img src="/images/lorcana-score-sheet.jpg" alt="A fountain pen resting on a printed game score sheet filled with tally marks" loading="lazy">
-  <figcaption>Keeping score the old way. Photo: <a href="https://www.pexels.com/photo/close-up-of-role-playing-game-score-sheet-with-pen-40243863/">Clément Proust / Pexels</a>.</figcaption>
+  <img src="/images/lorcana-score-pads.jpg" alt="Two blank Lorcana score pads and a pencil on a wooden table, next to a Disney Lorcana Challenge Tampa competitor badge" loading="lazy">
+  <figcaption>The paper way to keep score.</figcaption>
 </figure>
 
 In November I wrote about [a tool that reviews a duels.ink game log](/blog/lorcana-game-log-review/) and tells you where the game went wrong. I also keep a Markdown file for each deck: a table of games at the top, and a short write-up of each one below.

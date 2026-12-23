@@ -29,9 +29,9 @@ date: 2026-12-23T12:00:00-05:00
 .post-fig.narrow img { max-width: 420px; }
 </style>
 
-<figure class="post-fig">
-  <img src="/images/lorcana-riffle-shuffle.jpg" alt="Close-up of two hands riffle shuffling a deck of playing cards" loading="lazy">
-  <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Riffle_Shuffle.jpg">“Riffle Shuffle”</a> by Alexey Musulev, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, cropped.</figcaption>
+<figure class="post-fig narrow">
+  <img src="/images/lorcana-deck-in-hand.jpg" alt="A hand holding a fanned stack of sleeved Lorcana cards with Woody on top, in front of a green deck box" loading="lazy">
+  <figcaption>Sixty cards, seven in the opening hand.</figcaption>
 </figure>
 
 Grandmother Willow is one of the best two-cost cards in Amber, so my Lilo & Stitch deck plays the maximum four copies. Going first, how often do I have one on turn 2?
